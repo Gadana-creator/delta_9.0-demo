@@ -8,3 +8,5 @@ shradha Khapra
 Delta students
 # name
 manish saharan
+# village
+Gadana-Gajuwas
