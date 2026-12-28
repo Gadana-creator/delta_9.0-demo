@@ -4,3 +4,4 @@ let x=a+b;
 
 
 console.log(x);
+console.log("world");
